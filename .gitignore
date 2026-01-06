@@ -1,0 +1,10 @@
+*.o
+*.d
+cgen
+lexer
+parser
+semant
+*.s
+*~
+core
+tests/out/
